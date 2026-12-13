@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YTM Explicit Tag for Windows Media Overlay",
+  "version": "1.0.0",
+  "description": "Appends the Explicit (🅴) badge to track titles in Windows' media overlay on YouTube Music.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
